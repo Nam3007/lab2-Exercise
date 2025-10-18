@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ex2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="container">
+     <img src="Logo-HCMIU.svg.png" alt="HCMIU Logo" width="200" height="200">
+    <h2>Survey</h2>
+    <p>If you have a moment, we'd appreciate it if you would fill out this survey</p>
+    <h3>Your information</h3>
+    <form action="result.html">
+        <div class="info">
+            <label for="Fname"><b>First Name</b></label>
+            <input type="text" id="Fname" name="Fname" required><br><br>
+            <label for="Lname"><b>Last Name</b></label>
+            <input type="text" id="Lname" name="Lname" required><br><br>
+            <label for="email"><b>Email</b></label>
+            <input type="email" id="email" name="email" required><br><br>
+            <label for="Dob"><b>Date of Birth</b></label>
+            <input type="date" id="Dob" name="Dob" required><br><br>
+        </div>
+        <h3>How did you hear about us?</h3>
+        <input type="radio" name="Search Engine" value="Search Engine">Search Engine
+        <input type="radio" name="Word of mouth" value="Word of mouth">Word of mouth
+        <input type="radio" name="Social Media" value="Social Media">Social Media
+        <input type="radio" name="Other" value="Other">Other<br><br>
+
+        <h3>Would you like to receive announcements about new CDs and special offers?</h3>
+        <input type="checkbox" name="Yes" value="Yes">Yes, I'd like that<br><br>
+        <input type="checkbox" name="Yes" value="Yes">Yes, please send me email annnouncements.<br><br>
+
+        <p>Please contact me by: </p>
+        <select name="Contact" id="contact">
+            <option value="Email or postal mail">Email or postal mail</option>
+            <option value="Email only">Email only</option>
+            <option value="Postal mail only">Postal mail only</option>
+        </select><br>
+        <button type="submit">Submit</button>
+    </form>
+   </div>
+</body>
+</html>
